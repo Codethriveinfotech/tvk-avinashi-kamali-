@@ -725,10 +725,11 @@
 
     .instagram-update-card img {
       width: 100%;
-      height: 170px;
-      object-fit: cover;
-      object-position: center top;
+      height: 200px;
+      object-fit: contain;
+      object-position: center center;
       display: block;
+      background: #1a0000;
     }
 
     .instagram-update-body {
@@ -1265,6 +1266,7 @@
           <!-- Swipeable Viewport -->
           <div class="news-carousel-viewport" id="news-carousel">
 
+
             <!-- Card 1 -->
             <div class="news-card" data-category="development" data-reveal>
               <div class="news-image-wrapper">
@@ -1401,7 +1403,6 @@
             category: 'ELECTION WIN',
             date: 'Instagram Source',
             image: '/vijaysir.png',
-            position: 'center 20%',
             text: 'தமிழக வெற்றி கழகத் தலைவர் தளபதி விஜய் அவர்கள், அவிநாசியில் வரலாற்று வெற்றி பெற்ற சட்டமன்ற உறுப்பினர் S. Kamali அவர்களை வாழ்த்தி சான்றிதழ் வழங்கினார். TVK Leader Thalapathy Vijay congratulated S. Kamali, MLA of Avinashi constituency.'
           },
           {
@@ -1449,7 +1450,7 @@
 
         grid.innerHTML = updates.map(update => `
           <article class="instagram-update-card">
-            <img src="${update.image}" alt="${update.title}" style="${update.position ? `object-position: ${update.position};` : ''}">
+            <img src="${update.image}" alt="${update.title}">
             <div class="instagram-update-body">
               <div class="instagram-update-meta">
                 <span>${update.category}</span>
