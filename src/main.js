@@ -39,7 +39,7 @@ createIcons({
 
 // Set Hero Image (already set in HTML, this is a fallback)
 const heroImg = document.getElementById('hero-image')
-if (heroImg) heroImg.src = '/homefront.png'
+if (heroImg) heroImg.src = '/vijaysir.png'
 
 // Header Scroll Effect
 const header = document.querySelector('#main-header') || document.querySelector('header')
